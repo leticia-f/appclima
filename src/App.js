@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 const api ={
-    key: "f516e030699204ab6d4dd94876298249",
+    key: process.env.REACT_APP_WEATHER_KEY,
     base: "https://api.openweathermap.org/data/2.5/"
 }
 
